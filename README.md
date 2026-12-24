@@ -10,6 +10,14 @@
 
 A one-page A4 resume for research scientists in biotech and the life sciences, from late PhD to postdoc. Selected papers sit right under the header, followed by a laboratory techniques table with years and scale, then positions and education. Iris violet-blue on a serif and sans pairing, no photo, no personal data, clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for research scientists in biotech and the life sciences, from late PhD to postdoc.
+
+## Keywords
+
+Petri resume template, Petri resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
